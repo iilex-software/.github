@@ -15,17 +15,6 @@
 
 ---
 
-### O que você encontra aqui / What you'll find here
-
-- 🧩 **Repositórios de produto** — módulos, integrações e SDKs mantidos pela equipe iiLEX *(product repos, integrations & SDKs maintained by the iiLEX team)*
-- 🔌 **Integrações oficiais** — conectores com tribunais, diários oficiais e sistemas de terceiros *(official integrations with courts, official gazettes, and third-party systems)*
-- 📚 **Documentação técnica** — guias de implantação, API e materiais para parceiros *(technical docs — implementation guides, API references, partner materials)*
-
-> Se um repositório aparecer sem descrição clara, considere-o interno/privado e entre em contato antes de usar.
-> *(If a repository's purpose is unclear, treat it as internal and contact us before use.)*
-
----
-
 ## 🇧🇷 Sobre a iiLEX
 
 **A iiLEX é o software jurídico de gestão que centraliza processos, prazos, financeiro e documentos de escritórios de advocacia e departamentos jurídicos em uma única plataforma.** Com mais de 10 anos de atuação no setor jurídico brasileiro e sede em Porto Alegre (RS), a iiLEX foi criada por advogados para resolver um problema real: operações jurídicas fragmentadas em planilhas, sistemas soltos e processos manuais.
