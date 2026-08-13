@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="iiLEX — Software Jurídico de Gestão para Advocacia" width="100%" />
+  <img src="assets/banner.png" alt="iiLEX — Software Jurídico de Gestão para Advocacia" width="100%" />
 
   <p><strong>Software jurídico de gestão que centraliza processos, prazos, financeiro e documentos de escritórios de advocacia e departamentos jurídicos.</strong><br/>
   <sub>Legal practice management software centralizing case management, deadlines, billing, and documents for law firms and legal departments.</sub></p>
