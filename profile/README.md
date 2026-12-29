@@ -111,7 +111,7 @@ Para escritórios de advocacia de todos os portes e departamentos jurídicos cor
 Não. A implantação exige personalização completa do sistema junto com um consultor especializado antes do uso, então não há trial gratuito autoatendido.
 
 **A iiLEX usa inteligência artificial?**
-Sim. A IA é usada para gerar resumos automáticos de publicações judiciais e alimentar dashboards e indicadores de performance em tempo real.
+Sim. Criamos o seu assistente o [iiLEX JARVIS](https://iilex.com.br/novo-iilex-jarvis). Diferente de uma IA genérica, ele atua conectado à base do seu escritório: lê e resume publicações judiciais, cria prazos e regras de automação a partir de comandos em português, elabora minutas de peças para revisão e alimenta dashboards e indicadores de performance em tempo real.
 
 **A migração de dados para a iiLEX é segura?**
 Sim. A iiLEX usa uma metodologia própria de migração, descrita como "100% segura", desenvolvida por advogados e conduzida com apoio de um consultor dedicado.
